@@ -5,8 +5,8 @@
  "about": "Thon Ly's own site: his research, music, film and sport, and the doors for machines that read them. The papers themselves stay in English; everything around them is in Khmer.",
  "about_km": "គេហទំព័រផ្ទាល់ខ្លួនរបស់ លី​ ស៊ីវ​ ថូង៖ ការស្រាវជ្រាវ តន្ត្រី ភាពយន្ត និងកីឡារបស់គាត់ ព្រមទាំងច្រកសម្រាប់ម៉ាស៊ីនដែលអានវា។ ឯកសារស្រាវជ្រាវខ្លួនឯងនៅតែជាភាសាអង់គ្លេស ចំណែកអ្វីៗនៅជុំវិញវាជាភាសាខ្មែរ។",
  "accent": "#9333ea",
- "made": "2026-11-24",
- "commit": "e4b004e",
+ "made": "2026-12-02",
+ "commit": "b306a30",
  "groups": [
   {
    "name": "The header",
@@ -159,6 +159,27 @@
      "note_km": "ម៉ឺនុយ (☰)"
     },
     {
+     "key": "pick:components.hb-menu:e4698d4cea",
+     "en": "Mission",
+     "km": "បេសកកម្ម",
+     "note": "the menu (☰)",
+     "note_km": "ម៉ឺនុយ (☰)"
+    },
+    {
+     "key": "pick:components.hb-menu:21f685c811",
+     "en": "Forest of Humankind",
+     "km": "ព្រៃមនុស្សជាតិ",
+     "note": "the menu (☰)",
+     "note_km": "ម៉ឺនុយ (☰)"
+    },
+    {
+     "key": "pick:components.hb-menu:1200bbffef",
+     "en": "The Zero-Point Game ℠",
+     "km": "The Zero-Point Game ℠",
+     "note": "the menu (☰)",
+     "note_km": "ម៉ឺនុយ (☰)"
+    },
+    {
      "key": "pick:components.hb-menu:020d76dca6",
      "en": "Founder at HeartBank®",
      "km": "ស្ថាបនិកនៅ HeartBank®",
@@ -280,6 +301,20 @@
      "key": "i18n:footer.lightMode",
      "en": "Light Mode",
      "km": "ពន្លឺ ពេលថ្ងៃ",
+     "note": "the footer drawer (tap the bar at the bottom of the page)",
+     "note_km": "ផ្ទាំងបាតទំព័រ (ចុចរបារនៅខាងក្រោមទំព័រ)"
+    },
+    {
+     "key": "i18n:footer.terms",
+     "en": "Terms",
+     "km": "លក្ខខណ្ឌ",
+     "note": "the footer drawer (tap the bar at the bottom of the page)",
+     "note_km": "ផ្ទាំងបាតទំព័រ (ចុចរបារនៅខាងក្រោមទំព័រ)"
+    },
+    {
+     "key": "i18n:footer.privacy",
+     "en": "Privacy",
+     "km": "ឯកជនភាព",
      "note": "the footer drawer (tap the bar at the bottom of the page)",
      "note_km": "ផ្ទាំងបាតទំព័រ (ចុចរបារនៅខាងក្រោមទំព័រ)"
     },
@@ -2600,6 +2635,13 @@
      "km": "❤️ ភស្តុតាងនៃភាពជាមនុស្ស ដោយ HeartBank®",
      "note": "/login",
      "note_km": "/login"
+    },
+    {
+     "key": "pick:pages.login:9664e7fa34",
+     "en": "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+     "km": "គេហទំព័រនេះត្រូវបានការពារដោយ reCAPTCHA ហើយ គោលការណ៍ឯកជនភាព និង លក្ខខណ្ឌនៃសេវាកម្ម របស់ Google អនុវត្ត។",
+     "note": "/login",
+     "note_km": "/login"
     }
    ]
   },
@@ -2623,8 +2665,8 @@
     },
     {
      "key": "i18n:settings.notificationsDesc",
-     "en": "Receive notifications when you get new thanks",
-     "km": "ទទួលការ ជូនដំណឹង ពេលអ្នកទទួលបាន ការអរគុណថ្មី",
+     "en": "Lets this device receive alerts. Today this site sends them only to its administrator.",
+     "km": "អនុញ្ញាតឱ្យឧបករណ៍នេះទទួលការជូនដំណឹង។ បច្ចុប្បន្ន គេហទំព័រនេះផ្ញើវាទៅតែអ្នកគ្រប់គ្រងរបស់វាប៉ុណ្ណោះ។",
      "note": "/settings",
      "note_km": "/settings"
     },
