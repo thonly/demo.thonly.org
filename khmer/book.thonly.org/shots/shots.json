@@ -1,5 +1,5 @@
 {
- "made": "2026-11-26T16:00:42.030Z",
+ "made": "2026-12-25T18:12:05.522Z",
  "viewport": {
   "width": 390,
   "height": 844
@@ -7,8 +7,8 @@
  "states": {
   "km": {
    "url": "/km/",
-   "found": 52,
-   "images": 9
+   "found": 53,
+   "images": 12
   },
   "km-footer": {
    "url": "/km/",
@@ -19,379 +19,410 @@
    "url": "/km/",
    "found": 1,
    "images": 1
+  },
+  "km-pause": {
+   "url": "/km/",
+   "found": 1,
+   "images": 1
+  },
+  "km-play": {
+   "url": "/km/",
+   "found": 1,
+   "images": 1
   }
  },
  "entries": {
   "w.site": {
    "img": "km-0.webp",
-   "x": 20,
-   "y": 26,
-   "w": 125,
-   "h": 25
+   "x": 78,
+   "y": 22,
+   "w": 159,
+   "h": 51
   },
   "w.share": {
    "img": "km-0.webp",
-   "x": 310,
-   "y": 29,
-   "w": 47,
+   "x": 298,
+   "y": 38,
+   "w": 55,
    "h": 18
   },
   "w.h1": {
    "img": "km-0.webp",
-   "x": 114,
-   "y": 115,
-   "w": 180,
-   "h": 47
+   "x": 36,
+   "y": 207,
+   "w": 319,
+   "h": 53
   },
   "w.lede": {
    "img": "km-0.webp",
-   "x": 20,
-   "y": 188,
-   "w": 350,
-   "h": 180
-  },
-  "w.received": {
-   "img": "km-0.webp",
-   "x": 20,
-   "y": 462,
-   "w": 350,
-   "h": 22
-  },
-  "el.Air": {
-   "img": "km-0.webp",
-   "x": 51,
-   "y": 426,
-   "w": 26,
-   "h": 25
-  },
-  "book.Air.received": {
-   "img": "km-0.webp",
-   "x": 20,
-   "y": 489,
-   "w": 350,
-   "h": 61
-  },
-  "book.Air.note": {
-   "img": "km-0.webp",
-   "x": 20,
-   "y": 554,
-   "w": 350,
-   "h": 54
+   "x": 36,
+   "y": 268,
+   "w": 319,
+   "h": 123
   },
   "w.portrait_alt": {
    "img": "km-0.webp",
-   "x": 20,
-   "y": 100,
-   "w": 76,
-   "h": 76
+   "x": 36,
+   "y": 123,
+   "w": 72,
+   "h": 72
   },
   "w.share_aria": {
    "img": "km-0.webp",
-   "x": 276,
-   "y": 22,
-   "w": 94,
-   "h": 32
+   "x": 261,
+   "y": 26,
+   "w": 106,
+   "h": 44
+  },
+  "w.received": {
+   "img": "km-1.webp",
+   "x": 36,
+   "y": 409,
+   "w": 319,
+   "h": 25
+  },
+  "el.Air": {
+   "img": "km-1.webp",
+   "x": 66,
+   "y": 370,
+   "w": 31,
+   "h": 29
+  },
+  "book.Air.received": {
+   "img": "km-1.webp",
+   "x": 36,
+   "y": 436,
+   "w": 319,
+   "h": 65
+  },
+  "book.Air.note": {
+   "img": "km-1.webp",
+   "x": 36,
+   "y": 508,
+   "w": 319,
+   "h": 58
   },
   "w.given": {
-   "img": "km-1.webp",
-   "x": 37,
-   "y": 411,
-   "w": 316,
-   "h": 22
+   "img": "km-2.webp",
+   "x": 36,
+   "y": 409,
+   "w": 319,
+   "h": 25
   },
   "book.Air.title": {
-   "img": "km-1.webp",
-   "x": 149,
-   "y": 339,
-   "w": 92,
-   "h": 22
+   "img": "km-2.webp",
+   "x": 130,
+   "y": 324,
+   "w": 130,
+   "h": 29
   },
   "book.Air.sub": {
-   "img": "km-1.webp",
-   "x": 37,
-   "y": 470,
-   "w": 316,
+   "img": "km-2.webp",
+   "x": 36,
+   "y": 479,
+   "w": 319,
    "h": 29
   },
   "book.Air.what": {
-   "img": "km-1.webp",
-   "x": 37,
-   "y": 509,
-   "w": 316,
+   "img": "km-2.webp",
+   "x": 36,
+   "y": 522,
+   "w": 319,
    "h": 86
   },
   "book.Air.by": {
-   "img": "km-1.webp",
-   "x": 37,
-   "y": 607,
-   "w": 316,
-   "h": 24
+   "img": "km-2.webp",
+   "x": 36,
+   "y": 618,
+   "w": 319,
+   "h": 54
   },
   "el.Earth": {
-   "img": "km-1.webp",
-   "x": 51,
-   "y": 738,
-   "w": 9,
-   "h": 25
-  },
-  "book.Earth.received": {
-   "img": "km-1.webp",
-   "x": 20,
-   "y": 801,
-   "w": 350,
-   "h": 31
-  },
-  "w.placeholder": {
-   "img": "km-2.webp",
-   "x": 173,
-   "y": 418,
-   "w": 43,
-   "h": 8
-  },
-  "book.Earth.note": {
-   "img": "km-2.webp",
-   "x": 20,
-   "y": 133,
-   "w": 350,
-   "h": 27
-  },
-  "book.Earth.title": {
-   "img": "km-2.webp",
-   "x": 37,
-   "y": 474,
-   "w": 316,
+   "img": "km-3.webp",
+   "x": 66,
+   "y": 407,
+   "w": 11,
    "h": 29
   },
+  "book.Earth.received": {
+   "img": "km-3.webp",
+   "x": 36,
+   "y": 474,
+   "w": 319,
+   "h": 33
+  },
+  "book.Earth.note": {
+   "img": "km-3.webp",
+   "x": 36,
+   "y": 512,
+   "w": 319,
+   "h": 29
+  },
+  "book.Earth.title": {
+   "img": "km-4.webp",
+   "x": 36,
+   "y": 403,
+   "w": 319,
+   "h": 38
+  },
   "book.Earth.sub": {
-   "img": "km-2.webp",
-   "x": 37,
-   "y": 506,
-   "w": 316,
+   "img": "km-4.webp",
+   "x": 36,
+   "y": 445,
+   "w": 319,
    "h": 29
   },
   "book.Earth.what": {
-   "img": "km-2.webp",
-   "x": 37,
-   "y": 545,
-   "w": 316,
+   "img": "km-4.webp",
+   "x": 36,
+   "y": 488,
+   "w": 319,
    "h": 86
   },
   "book.Earth.by": {
-   "img": "km-2.webp",
-   "x": 37,
-   "y": 643,
-   "w": 316,
-   "h": 24
-  },
-  "el.Water": {
-   "img": "km-2.webp",
-   "x": 51,
-   "y": 774,
-   "w": 17,
-   "h": 25
-  },
-  "book.Water.by": {
-   "img": "km-2.webp",
-   "x": 37,
-   "y": 643,
-   "w": 316,
-   "h": 24
-  },
-  "book.Fire.by": {
-   "img": "km-2.webp",
-   "x": 37,
-   "y": 643,
-   "w": 316,
-   "h": 24
-  },
-  "book.Water.received": {
-   "img": "km-3.webp",
-   "x": 20,
-   "y": 406,
-   "w": 350,
-   "h": 31
-  },
-  "book.Water.note": {
-   "img": "km-3.webp",
-   "x": 20,
-   "y": 440,
-   "w": 350,
+   "img": "km-4.webp",
+   "x": 36,
+   "y": 584,
+   "w": 319,
    "h": 54
   },
-  "book.Water.title": {
-   "img": "km-3.webp",
-   "x": 37,
-   "y": 808,
-   "w": 316,
+  "book.Water.by": {
+   "img": "km-4.webp",
+   "x": 36,
+   "y": 584,
+   "w": 319,
+   "h": 54
+  },
+  "book.Fire.by": {
+   "img": "km-4.webp",
+   "x": 36,
+   "y": 584,
+   "w": 319,
+   "h": 54
+  },
+  "el.Water": {
+   "img": "km-5.webp",
+   "x": 66,
+   "y": 407,
+   "w": 21,
    "h": 29
   },
+  "book.Water.received": {
+   "img": "km-5.webp",
+   "x": 36,
+   "y": 473,
+   "w": 319,
+   "h": 33
+  },
+  "book.Water.note": {
+   "img": "km-5.webp",
+   "x": 36,
+   "y": 512,
+   "w": 319,
+   "h": 58
+  },
+  "book.Water.title": {
+   "img": "km-6.webp",
+   "x": 36,
+   "y": 403,
+   "w": 319,
+   "h": 38
+  },
   "book.Water.sub": {
-   "img": "km-4.webp",
-   "x": 37,
-   "y": 407,
-   "w": 316,
+   "img": "km-6.webp",
+   "x": 36,
+   "y": 445,
+   "w": 319,
    "h": 29
   },
   "book.Water.what": {
-   "img": "km-4.webp",
-   "x": 37,
-   "y": 446,
-   "w": 316,
+   "img": "km-6.webp",
+   "x": 36,
+   "y": 488,
+   "w": 319,
    "h": 86
   },
   "el.Fire": {
-   "img": "km-4.webp",
-   "x": 51,
-   "y": 675,
-   "w": 21,
-   "h": 25
+   "img": "km-7.webp",
+   "x": 66,
+   "y": 408,
+   "w": 26,
+   "h": 29
   },
   "book.Fire.received": {
-   "img": "km-4.webp",
-   "x": 20,
-   "y": 738,
-   "w": 350,
-   "h": 31
+   "img": "km-7.webp",
+   "x": 36,
+   "y": 474,
+   "w": 319,
+   "h": 33
   },
   "book.Fire.note": {
-   "img": "km-4.webp",
-   "x": 20,
-   "y": 772,
-   "w": 350,
-   "h": 27
+   "img": "km-7.webp",
+   "x": 36,
+   "y": 513,
+   "w": 319,
+   "h": 29
   },
   "book.Fire.title": {
-   "img": "km-5.webp",
-   "x": 154,
-   "y": 412,
-   "w": 83,
-   "h": 20
+   "img": "km-8.webp",
+   "x": 136,
+   "y": 408,
+   "w": 119,
+   "h": 28
   },
   "book.Fire.sub": {
-   "img": "km-5.webp",
-   "x": 37,
-   "y": 542,
-   "w": 316,
+   "img": "km-8.webp",
+   "x": 36,
+   "y": 565,
+   "w": 319,
    "h": 29
   },
   "book.Fire.what": {
-   "img": "km-5.webp",
-   "x": 37,
-   "y": 581,
-   "w": 316,
+   "img": "km-8.webp",
+   "x": 36,
+   "y": 608,
+   "w": 319,
    "h": 58
   },
   "el.Space": {
-   "img": "km-5.webp",
-   "x": 51,
-   "y": 781,
-   "w": 38,
-   "h": 25
+   "img": "km-9.webp",
+   "x": 66,
+   "y": 408,
+   "w": 46,
+   "h": 29
   },
   "book.Space.received": {
-   "img": "km-6.webp",
-   "x": 20,
-   "y": 407,
-   "w": 350,
-   "h": 31
+   "img": "km-9.webp",
+   "x": 36,
+   "y": 474,
+   "w": 319,
+   "h": 33
   },
   "book.Space.note": {
-   "img": "km-6.webp",
-   "x": 20,
-   "y": 440,
-   "w": 350,
-   "h": 54
+   "img": "km-9.webp",
+   "x": 36,
+   "y": 513,
+   "w": 319,
+   "h": 58
   },
   "book.Space.title": {
-   "img": "km-6.webp",
-   "x": 153,
-   "y": 709,
-   "w": 83,
-   "h": 20
-  },
-  "book.Space.edition": {
-   "img": "km-6.webp",
-   "x": 175,
-   "y": 739,
-   "w": 41,
-   "h": 8
+   "img": "km-10.webp",
+   "x": 134,
+   "y": 408,
+   "w": 122,
+   "h": 28
   },
   "book.Space.sub": {
-   "img": "km-7.webp",
-   "x": 37,
-   "y": 408,
-   "w": 316,
+   "img": "km-10.webp",
+   "x": 36,
+   "y": 564,
+   "w": 319,
    "h": 29
   },
   "book.Space.what": {
-   "img": "km-7.webp",
-   "x": 37,
-   "y": 447,
-   "w": 316,
+   "img": "km-10.webp",
+   "x": 36,
+   "y": 607,
+   "w": 319,
    "h": 86
   },
   "book.Space.when": {
-   "img": "km-7.webp",
-   "x": 37,
-   "y": 543,
-   "w": 316,
-   "h": 52
+   "img": "km-10.webp",
+   "x": 36,
+   "y": 703,
+   "w": 319,
+   "h": 54
+  },
+  "book.Space.edition": {
+   "img": "km-10.webp",
+   "x": 166,
+   "y": 445,
+   "w": 58,
+   "h": 12
   },
   "book.Space.by": {
-   "img": "km-7.webp",
-   "x": 37,
-   "y": 607,
-   "w": 316,
-   "h": 24
+   "img": "km-10.webp",
+   "x": 36,
+   "y": 767,
+   "w": 319,
+   "h": 54
   },
   "w.foot": {
-   "img": "km-7.webp",
-   "x": 20,
-   "y": 773,
-   "w": 350,
-   "h": 22
+   "img": "km-11.webp",
+   "x": 23,
+   "y": 613,
+   "w": 344,
+   "h": 19
+  },
+  "w.terms": {
+   "img": "km-11.webp",
+   "x": 132,
+   "y": 637,
+   "w": 52,
+   "h": 43
+  },
+  "w.privacy": {
+   "img": "km-11.webp",
+   "x": 196,
+   "y": 637,
+   "w": 62,
+   "h": 43
   },
   "w.auto": {
-   "img": "km-7.webp",
-   "x": 221,
-   "y": 815,
-   "w": 69,
-   "h": 25
+   "img": "km-11.webp",
+   "x": 208,
+   "y": 698,
+   "w": 79,
+   "h": 34
   },
   "w.light": {
-   "img": "km-7.webp",
-   "x": 290,
-   "y": 815,
-   "w": 30,
-   "h": 25
+   "img": "km-11.webp",
+   "x": 287,
+   "y": 698,
+   "w": 35,
+   "h": 34
   },
   "w.dark": {
-   "img": "km-7.webp",
-   "x": 320,
-   "y": 815,
-   "w": 46,
-   "h": 25
+   "img": "km-11.webp",
+   "x": 321,
+   "y": 698,
+   "w": 53,
+   "h": 34
   },
   "w.lang_aria": {
-   "img": "km-8.webp",
-   "x": 20,
-   "y": 752,
-   "w": 83,
-   "h": 33
+   "img": "km-11.webp",
+   "x": 12,
+   "y": 694,
+   "w": 95,
+   "h": 42
   },
   "w.theme_aria": {
-   "img": "km-8.webp",
-   "x": 217,
-   "y": 752,
-   "w": 153,
-   "h": 33
+   "img": "km-11.webp",
+   "x": 204,
+   "y": 694,
+   "w": 175,
+   "h": 42
   },
   "w.copied": {
    "img": "km-link-copied-0.webp",
-   "x": 20,
-   "y": 63,
-   "w": 350,
-   "h": 20
+   "x": 12,
+   "y": 83,
+   "w": 367,
+   "h": 35
+  },
+  "w.pause": {
+   "img": "km-pause-0.webp",
+   "x": 305,
+   "y": 400,
+   "w": 59,
+   "h": 44
+  },
+  "w.play": {
+   "img": "km-play-0.webp",
+   "x": 301,
+   "y": 400,
+   "w": 63,
+   "h": 44
   }
  },
  "missed": [

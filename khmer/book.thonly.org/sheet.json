@@ -6,8 +6,8 @@
  "about": "The library of books by Thon Ly: five books he received, beside the five Miss Aquarius writes and he gives forward. Our Khmer, drafted 2026-11-26.",
  "about_km": "បណ្ណាល័យសៀវភៅរបស់ លី​ ស៊ីវ​ ថូង៖ សៀវភៅប្រាំក្បាលដែលគាត់បានទទួល នៅក្បែរសៀវភៅប្រាំក្បាលដែល Miss Aquarius សរសេរ ហើយគាត់ផ្តល់បន្ត។ ភាសាខ្មែររបស់យើង ព្រាងនៅថ្ងៃទី ២៦ ខែវិច្ឆិកា ឆ្នាំ ២០២៦។",
  "accent": "#6b4fa0",
- "made": "2026-11-26",
- "commit": "c0b46c3",
+ "made": "2026-12-25",
+ "commit": "55fef67",
  "groups": [
   {
    "name": "1 · The top of the page",
@@ -31,8 +31,8 @@
      "key": "w.h1",
      "en": "The Library",
      "km": "បណ្ណាល័យ",
-     "note": "the page's title, beside the portrait",
-     "note_km": "ចំណងជើងទំព័រ នៅក្បែររូបភាព"
+     "note": "the page's title, under the portrait",
+     "note_km": "ចំណងជើងទំព័រ នៅក្រោមរូបភាព"
     },
     {
      "key": "w.lede",
@@ -63,11 +63,18 @@
      "note_km": "តំណនៅខាងក្រោមកាតសៀវភៅនីមួយៗ"
     },
     {
-     "key": "w.placeholder",
-     "en": "[ PLACEHOLDER ART ]",
-     "km": "[ គំនូរបណ្តោះអាសន្ន ]",
-     "note": "the small line under each drawn cover",
-     "note_km": "បន្ទាត់តូចនៅក្រោមគម្របដែលគូរនីមួយៗ"
+     "key": "w.pause",
+     "en": "Pause",
+     "km": "ផ្អាក",
+     "note": "the button on the drawing at the top: it stops the movement",
+     "note_km": "ប៊ូតុងនៅលើគំនូរខាងលើ៖ វាបញ្ឈប់ចលនា"
+    },
+    {
+     "key": "w.play",
+     "en": "Play",
+     "km": "លេង",
+     "note": "the same button, once the drawing is stopped",
+     "note_km": "ប៊ូតុងដដែល ពេលគំនូរឈប់ហើយ"
     }
    ]
   },
@@ -79,8 +86,8 @@
      "key": "el.Air",
      "en": "Air",
      "km": "ខ្យល់",
-     "note": "the pair's element, at its left",
-     "note_km": "ធាតុនៃគូនេះ នៅខាងឆ្វេង"
+     "note": "the pair's element, under the picture",
+     "note_km": "ធាតុនៃគូនេះ នៅក្រោមគំនូរ"
     },
     {
      "key": "book.Air.received",
@@ -134,8 +141,8 @@
      "key": "el.Earth",
      "en": "Earth",
      "km": "ដី",
-     "note": "the pair's element, at its left",
-     "note_km": "ធាតុនៃគូនេះ នៅខាងឆ្វេង"
+     "note": "the pair's element, under the picture",
+     "note_km": "ធាតុនៃគូនេះ នៅក្រោមគំនូរ"
     },
     {
      "key": "book.Earth.received",
@@ -189,8 +196,8 @@
      "key": "el.Water",
      "en": "Water",
      "km": "ទឹក",
-     "note": "the pair's element, at its left",
-     "note_km": "ធាតុនៃគូនេះ នៅខាងឆ្វេង"
+     "note": "the pair's element, under the picture",
+     "note_km": "ធាតុនៃគូនេះ នៅក្រោមគំនូរ"
     },
     {
      "key": "book.Water.received",
@@ -244,8 +251,8 @@
      "key": "el.Fire",
      "en": "Fire",
      "km": "ភ្លើង",
-     "note": "the pair's element, at its left",
-     "note_km": "ធាតុនៃគូនេះ នៅខាងឆ្វេង"
+     "note": "the pair's element, under the picture",
+     "note_km": "ធាតុនៃគូនេះ នៅក្រោមគំនូរ"
     },
     {
      "key": "book.Fire.received",
@@ -299,8 +306,8 @@
      "key": "el.Space",
      "en": "Space",
      "km": "អាកាស",
-     "note": "the pair's element, at its left",
-     "note_km": "ធាតុនៃគូនេះ នៅខាងឆ្វេង"
+     "note": "the pair's element, under the picture",
+     "note_km": "ធាតុនៃគូនេះ នៅក្រោមគំនូរ"
     },
     {
      "key": "book.Space.received",
@@ -339,15 +346,15 @@
     },
     {
      "key": "book.Space.when",
-     "en": "A new edition every 7 January, from 2027.",
-     "km": "មានការបោះពុម្ពថ្មី រៀងរាល់ថ្ងៃទី ៧ ខែមករា ចាប់ពីឆ្នាំ ២០២៧។",
+     "en": "A new edition every 7 January, from 2028.",
+     "km": "មានការបោះពុម្ពថ្មី រៀងរាល់ថ្ងៃទី ៧ ខែមករា ចាប់ពីឆ្នាំ ២០២៨។",
      "note": "the card, under its paragraph",
      "note_km": "កាត នៅក្រោមកថាខណ្ឌរបស់វា"
     },
     {
      "key": "book.Space.edition",
-     "en": "EDITION 2027",
-     "km": "បោះពុម្ពឆ្នាំ ២០២៧",
+     "en": "EDITION 2028",
+     "km": "បោះពុម្ពឆ្នាំ ២០២៨",
      "note": "on the drawn cover, under the title",
      "note_km": "នៅលើគម្របដែលគូរ នៅក្រោមចំណងជើង"
     },
@@ -370,6 +377,20 @@
      "km": "thonly.org មិនយកប្រាក់ចំណេញ · គ្មានការផ្សាយពាណិជ្ជកម្ម",
      "note": "the footer's first line",
      "note_km": "បន្ទាត់ទីមួយនៃបាតកថា"
+    },
+    {
+     "key": "w.terms",
+     "en": "Terms",
+     "km": "លក្ខខណ្ឌ",
+     "note": "the footer, the link to the terms of use",
+     "note_km": "បាតកថា តំណទៅលក្ខខណ្ឌប្រើប្រាស់"
+    },
+    {
+     "key": "w.privacy",
+     "en": "Privacy",
+     "km": "ឯកជនភាព",
+     "note": "the footer, the link to the privacy policy",
+     "note_km": "បាតកថា តំណទៅគោលការណ៍ឯកជនភាព"
     },
     {
      "key": "w.auto",
@@ -456,8 +477,8 @@
     },
     {
      "key": "w.cover",
-     "en": "Cover: {title} (placeholder art)",
-     "km": "គម្រប៖ {title} (គំនូរបណ្តោះអាសន្ន)",
+     "en": "Cover: {title}",
+     "km": "គម្រប៖ {title}",
      "note": "each drawn cover's description, read aloud; {title} is the book's title",
      "note_km": "ការពិពណ៌នាគម្របដែលគូរនីមួយៗ ដែលអានឮៗ៖ {title} គឺជាចំណងជើងសៀវភៅ"
     },
