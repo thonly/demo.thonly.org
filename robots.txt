@@ -21,6 +21,7 @@ User-agent: cohere-ai
 User-agent: MistralAI-User
 User-agent: DuckAssistBot
 Disallow: /book/
+Disallow: /covers/
 
 # Everyone else, the link-preview crawlers included. ⛔ Never a Disallow in this group: it would also stop link
 # previews, and Facebook caches a robots file for about a day. The pages here are kept out of search by naming the
