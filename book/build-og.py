@@ -76,10 +76,10 @@ def main():
             print("%s %d bytes" % (name, os.path.getsize(out)))
             # ⭐ THE GENERATOR STAMPS ITS OWN OUTPUT. A card rebuilt without this is an undeclared file the
             # next commit would (rightly) refuse — and the fix would be a human remembering. This is drawn
-            # from the site's own tokens by headless Chrome: no AI in the image itself.
+            # from the site's own tokens by headless Chrome: the drawing is code that AI wrote, so `composite`.
             subprocess.run(["python3", os.path.join(HERE, "..", "..", "..", "..",
                                                     ".claude/skills/media/scripts/stamp.py"), out,
-                            "--source", "drawn", "--rights", "cc0", "--register", register,
+                            "--source", "composite", "--rights", "cc0", "--register", register,
                             "--disclosure", disclosure, "--note", note],
                            check=True, capture_output=True)
 
